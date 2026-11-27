@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تذكرتي | احجز تذاكر الحفلات والمباريات والمسرح</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Reem+Kufi:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav class="nav" aria-label="القائمة الرئيسية">
+      <a href="#" class="logo"><i></i>تذكرتي</a>
+      <div>
+        <a class="link" href="#events">الفعاليات</a>
+        <a class="link" href="#mine">حجوزاتي</a>
+      </div>
+    </nav>
+    <div class="hero">
+      <h1>احجز مقعدك في أي فعالية بدقيقتين</h1>
+      <p>حفلات، مباريات، مسرح وسينما في القاهرة والإسكندرية. اختار مكانك على الخريطة وتذكرتك توصلك فوراً.</p>
+      <form class="search" role="search" onsubmit="return false">
+        <input id="q" type="search" placeholder="ابحث باسم الفعالية أو المدينة" aria-label="بحث">
+        <a class="btn" href="#events">شوف الفعاليات</a>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="events">
+    <div class="filters" id="filters" role="group" aria-label="التصنيفات"></div>
+    <h2 class="title">الفعاليات القادمة</h2>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="mine">
+    <h2 class="title">حجوزاتي</h2>
+    <div class="mine" id="mine-list"></div>
+  </section>
+</main>
+
+<footer><div class="wrap">© 2026 تذكرتي، مشروع تجريبي للتعلم.</div></footer>
+
+<dialog id="dlg" aria-labelledby="dtitle">
+  <div class="dhead">
+    <div><h3 id="dtitle"></h3><p id="dmeta"></p></div>
+    <button class="x" id="close" aria-label="إغلاق">✕</button>
+  </div>
+  <div class="dbody" id="dbody"></div>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
